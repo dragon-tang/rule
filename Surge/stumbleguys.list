@@ -1,0 +1,5 @@
+DEST-PORT,5056
+DEST-PORT,5055
+DOMAIN,ns.photonengine.io,extended-matching
+DOMAIN-SUFFIX,stumbleguys.com,extended-matching
+DOMAIN-SUFFIX,datadog.pool.ntp.org,extended-matching
